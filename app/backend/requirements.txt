@@ -88,7 +88,7 @@ click==8.3.1
     #   prompty
     #   quart
     #   uvicorn
-cryptography==44.0.1
+cryptography==49.0.0
     # via
     #   -r requirements.in
     #   azure-identity
